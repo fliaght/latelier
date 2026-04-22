@@ -272,3 +272,10 @@ What you **never** reimplement:
 6. **Dependency direction is one-way**: pages → (shell/state/styles/tasks/engine). Nothing in the framework imports from `pages/`.
 7. **After any code change, restart via `./restart_mesop.sh`** — Mesop's hot reload is not reliable.
 
+---
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE) for the full text.
+
+Use, modify, and redistribute freely; if you distribute a modified version (including over a network), you must release your modifications under the same license.
